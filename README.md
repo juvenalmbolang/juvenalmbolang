@@ -59,12 +59,6 @@ Mes projets sont documentés progressivement afin de partager non seulement les 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=juvenalmbolang&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=juvenalmbolang&layout=compact&hide_border=true)
-
 ## 📫 Me contacter
 
 - 🌐 Portfolio : [mh-portfolio-delta.vercel.app](https://mh-portfolio-delta.vercel.app/)
